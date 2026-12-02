@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.env
+.venv/
+outputs/
+*.glb
+*.fbx
+*.obj
+*.mtl
+*.blend
+*.blend1
+*.zip
+.pytest_cache/

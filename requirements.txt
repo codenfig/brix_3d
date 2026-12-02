@@ -1,0 +1,2 @@
+# Install into a compatible Microsoft TRELLIS Python environment.
+gradio>=5,<6
